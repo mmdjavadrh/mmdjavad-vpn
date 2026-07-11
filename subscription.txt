@@ -1,0 +1,1 @@
+vless://063a71ba-1c71-45bc-b618-50c9c0d25220@172.67.211.21:443?path=%2FZEUS_PANEL_BOT&security=tls&fragment=200-3000%2C1-2&encryption=none&insecure=0&host=zeus-panel-vh9q7e.zeus-zfxfrt.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=zeus-panel-vh9q7e.zeus-zfxfrt.workers.dev#mmdjavad
